@@ -3,13 +3,13 @@ import Navbar from "../components/layout/Navbar";
 
 export default function MainLayout() {
   return (
-    <div className="min-h-screen bg-white text-gray-900">
+    <div className="min-h-screen bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-colors duration-300">
       <Navbar />
 
-      {/* spacing because navbar is fixed */}
-      <div className="pt-20">
+      {/* Navbar height spacing */}
+      <main className="pt-20">
         <Outlet />
-      </div>
+      </main>
     </div>
   );
 }
