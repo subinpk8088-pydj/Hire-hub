@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #7fbf7f;
+  --bg-soft: #f6f9f6;
+}
+
+body {
+  @apply bg-white text-gray-900 transition-colors duration-300;
+}
+
+/* DARK MODE */
+.dark body {
+  @apply bg-gray-900 text-gray-100;
+}
+
+.dark {
+  --bg-soft: #111827;
+}
